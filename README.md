@@ -1,2 +1,3 @@
 # Sticky-Notes
-App for sticky notes
+App for creating and updating sticky notes
+
